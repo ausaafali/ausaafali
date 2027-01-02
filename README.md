@@ -12,14 +12,10 @@
 
 <!-- ===================== SOCIAL / CONTACT BADGES ===================== -->
 <p align="center">
-  <!-- TODO: replace "#" with your real portfolio URL, or delete this badge -->
-  <a href="#">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-6D28D9?style=for-the-badge&logo=codewars&logoColor=white" alt="Portfolio Website" />
-  </a>
   <a href="https://www.linkedin.com/in/ausaafali/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ausafali774@gmail.com">
+  <a href="mailto:ausafali747@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/ausaafali">
@@ -36,21 +32,49 @@
 <!-- ===================== ABOUT ME ===================== -->
 ## 💫 About Me
 
-- 🔭 Currently working on a **Private Project**
-- 🌱 Diving deeper into **Next.js**, **Nest.js** and the **MERN stack**
-- 👯 Looking to collaborate on **Open Source** initiatives
-- 💬 Ask me about **Laravel**, **Livewire**, **Tailwind**, and **Front-End Ideas**
-- ☕ Fun fact: **I run on tea.**
-- 📫 Reach me at [ausafali774@gmail.com](mailto:ausafali774@gmail.com)
+Full-stack developer in **Pakistan** 🇵🇰, **open to remote work**. 2.5+ years of experience and 100+ websites behind me, from agency sites to a multi-module CMS built with Next.js and NestJS.
+
+- 🔭 Building **my own products** with Laravel, Next.js and Python
+- 🌱 Diving deeper into **Next.js**, **NestJS** and the **MERN stack**
+- 👯 Looking to collaborate on **open source**
+- 💬 Ask me about **Laravel**, **Livewire**, **Tailwind** and **front-end ideas**
+- ☕ Fun fact: **I run on tea**
+
+```php
+$ausaf = Developer::make()
+    ->backend(['Laravel', 'NestJS', 'Node.js'])
+    ->frontend(['React', 'Next.js', 'Livewire', 'Tailwind CSS'])
+    ->fuel('tea')
+    ->openToRemote();
+
+while ($ausaf->hasTea()) {
+    $ausaf->ship();
+}
+```
 
 <br>
 
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,nodejs,nestjs,php,laravel,tailwind,python,git,github,vscode&theme=dark" alt="My Skills" />
-</p>
+<table align="center">
+  <tr>
+    <th align="left">Frontend</th>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bootstrap,jquery,html,css&theme=dark" alt="Frontend icons: js, ts, react, nextjs, tailwind, bootstrap, jquery, html, css" /></td>
+  </tr>
+  <tr>
+    <th align="left">Backend</th>
+    <td><img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,express,python&theme=dark" alt="Backend icons: php, laravel, nodejs, nestjs, express, python" /></td>
+  </tr>
+  <tr>
+    <th align="left">Databases</th>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases icons: mysql, postgres, mongodb" /></td>
+  </tr>
+  <tr>
+    <th align="left">Tools</th>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" alt="Tools icons: git, github, docker, vscode" /></td>
+  </tr>
+</table>
 
 <br>
 
@@ -58,19 +82,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ausaafali&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6D28D9&icon_color=06B6D4" alt="Github Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ausaafali&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6D28D9" alt="Top Languages" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ausaafali&theme=tokyonight" alt="GitHub profile details" />
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ausaafali&theme=tokyonight" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ausaafali&theme=tokyonight" alt="Repositories per language" />
 </p>
 
 <!-- Streak: moved off herokuapp.com to the maintained host -->
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ausaafali&theme=tokyonight&hide_border=true&background=0D1117&ring=6D28D9&fire=06B6D4&currStreakLabel=06B6D4" alt="GitHub Streak Stats" />
-</p>
-
-<!-- Trophies: the public instance is rate-limited. For reliability, self-host
-     ryo-ma/github-profile-trophy on Vercel and swap the domain below. -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ausaafali&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub Trophies" />
 </p>
 
 <br>
@@ -84,10 +105,12 @@
 </p>
 
 <!-- ===================== SNAKE ===================== -->
-<!-- Needs .github/workflows/snake.yml in the ausaafali/ausaafali repo.
-     Run it once from the Actions tab so the "output" branch exists. -->
+<!-- Redrawn daily by .github/workflows/snake.yml, which writes to the "output" branch. -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ausaafali/ausaafali/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ausaafali/ausaafali/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ausaafali/ausaafali/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my GitHub contributions" />
+  </picture>
 </p>
 
 <br>
