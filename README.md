@@ -12,6 +12,9 @@
 
 <!-- ===================== SOCIAL / CONTACT BADGES ===================== -->
 <p align="center">
+  <a href="https://ausafali.pages.dev">
+    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/ausaafali/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
